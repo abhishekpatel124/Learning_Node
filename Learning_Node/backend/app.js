@@ -15,6 +15,4 @@ notes.push(req.body);
  res.status(201).json({message: 'Note added successfully', notes});
 });
 
-app.listen(3000, () => {
-    console.log('Server is running on port 3000');
-});
+export default app;

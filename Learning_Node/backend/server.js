@@ -1,5 +1,7 @@
-import app from ".src/app.js";
-app.listen(3000,()=>{
-    console.log("Server is running");
-    console.log("Server is runnig at the port 3000")
-})
+import app from "./app.js";
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+});
